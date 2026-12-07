@@ -1,0 +1,26 @@
+title: Ian Sexton
+description: Filmmaker, artist, and educator.
+url: https://www.ian-sexton.com
+baseurl: ""
+markdown: kramdown
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [Gemfile, Gemfile.lock, README.md, setup-portfolio.sh]
+collections:
+  projects:
+    output: true
+    permalink: /work/projects/:name/
+  current:
+    output: true
+    permalink: /current/:name/
+  resources:
+    output: true
+    permalink: /teaching/resources/:name/
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: "", type: projects}
+    values: {layout: project}
+  - scope: {path: "", type: current}
+    values: {layout: project}
+  - scope: {path: "", type: resources}
+    values: {layout: project}

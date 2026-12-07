@@ -1,0 +1,4 @@
+---
+title: Work
+---
+<section class="container py-4"><h1>Work</h1><nav class="d-flex flex-wrap gap-3 my-4" aria-label="Work categories">{% for category in site.data.categories %}<a href="{{ '/work/' | append: category.key | append: '/' | relative_url }}">{{ category.title }}</a>{% endfor %}</nav>{% assign items = site.projects | sort: 'title' %}{% include gallery.html items=items %}</section>

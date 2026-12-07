@@ -1,0 +1,1 @@
+<div class="row g-3 row-cols-2 row-cols-md-3">{% for project in include.items %}<div class="col"><a class="project-card" href="{{ project.url | relative_url }}">{% if project.thumbnail %}<img class="project-thumb" src="{{ project.thumbnail | relative_url }}" alt="" loading="lazy">{% endif %}<div class="py-2">{{ project.title | escape }}</div></a></div>{% endfor %}</div>

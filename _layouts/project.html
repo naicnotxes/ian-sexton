@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<article class="container py-4"><h1>{{ page.title | escape }}</h1>
+{% if page.vimeo_embed %}<iframe class="video my-4" style="--video-ratio: {{ page.aspect_ratio | default: '16/9' | escape }}" src="{{ page.vimeo_embed | escape }}" title="{{ page.title | escape }}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>{% elsif page.thumbnail %}<img class="img-fluid my-4" src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+<div class="prose">{% if page.year or page.duration or page.medium %}<p class="text-secondary">{{ page.year }} {{ page.medium }} {{ page.duration }}</p>{% endif %}{{ content }}</div></article>
