@@ -1,0 +1,31 @@
+{% assign category = include.category %}
+
+{% assign category_url = '/work/'
+    | append: category.key
+    | append: '/' %}
+
+<a class="category-card"
+   href="{{ category_url | relative_url }}">
+
+    <div class="category-cover">
+
+        {% if category.cover and category.cover != empty %}
+
+            <img
+                src="{{ category.cover | relative_url }}"
+                alt=""
+                loading="lazy">
+
+        {% else %}
+
+            <div class="category-placeholder"></div>
+
+        {% endif %}
+
+    </div>
+
+    <div class="category-title">
+        {{ category.title }}
+    </div>
+
+</a>

@@ -1,0 +1,21 @@
+<nav class="work-nav" aria-label="Work categories">
+
+    {% for category in site.data.categories %}
+
+        {% assign category_url = '/work/'
+            | append: category.key
+            | append: '/' %}
+
+        <a href="{{ category_url | relative_url }}"
+           {% if page.category == category.key %}
+               class="active"
+               aria-current="page"
+           {% endif %}>
+
+            {{ category.title }}
+
+        </a>
+
+    {% endfor %}
+
+</nav>

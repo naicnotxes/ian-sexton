@@ -1,6 +1,64 @@
 ---
 layout: default
 ---
-<article class="container py-4"><h1>{{ page.title | escape }}</h1>
-{% if page.vimeo_embed %}<iframe class="video my-4" style="--video-ratio: {{ page.aspect_ratio | default: '16/9' | escape }}" src="{{ page.vimeo_embed | escape }}" title="{{ page.title | escape }}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>{% elsif page.thumbnail %}<img class="img-fluid my-4" src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
-<div class="prose">{% if page.year or page.duration or page.medium %}<p class="text-secondary">{{ page.year }} {{ page.medium }} {{ page.duration }}</p>{% endif %}{{ content }}</div></article>
+
+<article class="container project-page">
+
+    <header class="project-heading">
+        <h1>{{ page.title }}</h1>
+
+        <div class="project-meta">
+            {% if page.year %}
+                <span>{{ page.year }}</span>
+            {% endif %}
+
+            {% if page.medium %}
+                <span>{{ page.medium }}</span>
+            {% endif %}
+
+            {% if page.duration %}
+                <span>{{ page.duration }}</span>
+            {% endif %}
+        </div>
+    </header>
+
+    {% if page.vimeo_embed %}
+
+        {% include vimeo.html
+            url=page.vimeo_embed
+            ratio=page.aspect_ratio
+            title=page.title %}
+
+    {% elsif page.thumbnail %}
+
+        <img
+            src="{{ page.thumbnail | relative_url }}"
+            alt="{{ page.title | escape }}"
+            class="project-image">
+
+    {% endif %}
+
+    <div class="project-description">
+        {{ content }}
+    </div>
+
+    {% if page.images %}
+    <div class="project-gallery">
+        {% for image in page.images %}
+            <img
+                src="{{ image | relative_url }}"
+                alt="{{ page.title | escape }}"
+                loading="lazy">
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="project-categories">
+        {% for category in page.categories %}
+            <a href="{{ '/work/' | append: category | append: '/' | relative_url }}">
+                {{ category | capitalize }}
+            </a>
+        {% endfor %}
+    </div>
+
+</article>

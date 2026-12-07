@@ -1,4 +1,47 @@
 ---
 title: Work
 ---
-<section class="container py-4"><h1>Work</h1><nav class="d-flex flex-wrap gap-3 my-4" aria-label="Work categories">{% for category in site.data.categories %}<a href="{{ '/work/' | append: category.key | append: '/' | relative_url }}">{{ category.title }}</a>{% endfor %}</nav>{% assign items = site.projects | sort: 'title' %}{% include gallery.html items=items %}</section>
+
+<section class="container py-4">
+
+    <h1>Work</h1>
+
+    {% include work-nav.html %}
+
+    {% assign primary = site.data.categories
+        | where: "group", "primary" %}
+
+    <div class="row g-3 mb-5">
+
+        {% for category in primary %}
+
+            <div class="col-12 col-md-6">
+
+                {% include category-card.html
+                    category=category %}
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+    {% assign collections = site.data.categories
+        | where: "group", "collection" %}
+
+    <div class="row g-3 row-cols-2 row-cols-md-3">
+
+        {% for category in collections %}
+
+            <div class="col">
+
+                {% include category-card.html
+                    category=category %}
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
