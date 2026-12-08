@@ -1,0 +1,33 @@
+---
+title:
+layout: project
+subtitle:
+year:
+status:
+medium:
+format:
+duration:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
+thumbnail:
+vimeo_embed:
+aspect_ratio: "16/9"
+gallery_mode: sequential
+images: []
+order: 10
+featured: false
+featured_order:
+current: false
+categories:
+  - still
+---
+
+<!-- Set thumbnail to the artwork path. Add the artwork statement here. -->

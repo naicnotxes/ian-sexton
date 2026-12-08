@@ -16,7 +16,7 @@
 
 - title: Fossils
   key: fossils
-  cover: /img/collage/collage_01.jpg
+  cover: /img/collage/collage_05.png
   group: collection
   url: /work/projects/fossils/
 
@@ -32,7 +32,7 @@
 
 - title: Documentary
   key: documentary
-  cover:
+  cover: /img/film_stills/the_inheritance.jpg
   group: collection
 
 - title: Commercial

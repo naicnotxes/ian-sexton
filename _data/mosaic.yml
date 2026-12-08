@@ -10,8 +10,8 @@
 - image: /img/manifestations/007_7.JPG
   project: manifestations
 
-- image: /img/film_stills/gait.png
-  project: gait
+- image: /img/film_stills/crow_encode_error.png
+  project: crow-encode-error
 
 - image: /img/film_stills/wetlands.png
   project: wetlands
@@ -32,4 +32,4 @@
   project: show-reel
 
 - image: /img/film_stills/across_the_pond.jpg
-  project: across-the-ponds
+  project: across-the-pond

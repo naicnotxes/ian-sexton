@@ -1,0 +1,70 @@
+
+{% for group in include.groups %}
+
+<section class="video-group">
+
+    {% if group.title and group.title != empty %}
+        <h2>{{ group.title | escape }}</h2>
+    {% endif %}
+
+    {% if group.description and group.description != empty %}
+        <div class="video-group-description">
+            {{ group.description | markdownify }}
+        </div>
+    {% endif %}
+
+    {% assign columns = group.columns | default: 3 %}
+
+    <div class="row g-3 video-group-grid
+        {% case columns %}
+            {% when 1 %} row-cols-1
+            {% when 2 %} row-cols-1 row-cols-md-2
+            {% else %} row-cols-1 row-cols-md-3
+        {% endcase %}">
+
+        {% for video in group.videos %}
+
+            {% if video.url and video.url != empty %}
+
+                <div class="col">
+
+                    <figure class="video-item">
+
+                        {% include vimeo.html
+                            url=video.url
+                            ratio=video.aspect_ratio
+                            title=video.title %}
+
+                        {% if video.title or video.caption %}
+
+                            <figcaption>
+
+                                {% if video.title %}
+                                    <div class="video-title">
+                                        {{ video.title | escape }}
+                                    </div>
+                                {% endif %}
+
+                                {% if video.caption %}
+                                    <div class="video-caption">
+                                        {{ video.caption | markdownify }}
+                                    </div>
+                                {% endif %}
+
+                            </figcaption>
+
+                        {% endif %}
+
+                    </figure>
+
+                </div>
+
+            {% endif %}
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endfor %}
