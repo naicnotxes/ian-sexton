@@ -15,7 +15,7 @@
 
 - title: Fossils
   key: fossils
-  cover:
+  cover: /img/collage/collage_01.jpg
   group: collection
 
 - title: Educational
@@ -25,7 +25,7 @@
 
 - title: Narrative
   key: narrative
-  cover: /img/film_stills/katherine_edited.jpg
+  cover: /img/film_stills/katherine.jpg
   group: collection
 
 - title: Documentary
@@ -40,5 +40,5 @@
 
 - title: Experimental
   key: experimental
-  cover: /img/film_stills/frequency_response_edited.jpg
+  cover: /img/film_stills/frequency_response.jpg
   group: collection

@@ -1,0 +1,14 @@
+---
+title: "Crow - Encode Error"
+layout: project
+categories:
+  - moving
+  - experimental
+medium: Moving Image
+order: 70
+thumbnail: /img/film_stills/crow_encode_error.png
+vimeo_embed: "https://player.vimeo.com/video/382914939?h=ab31fb2e41&autopause=0&player_id=0&app_id=58479"
+aspect_ratio: "16/9"
+featured: false
+current: false
+---
