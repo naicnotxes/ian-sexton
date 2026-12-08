@@ -11,4 +11,21 @@ vimeo_embed: "https://player.vimeo.com/video/518849618?h=16f613f099&autopause=0&
 aspect_ratio: "8/5"
 featured: false
 current: false
+subtitle:
+year:
+status:
+format:
+duration:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
+images: []
+gallery_mode: sequential
 ---

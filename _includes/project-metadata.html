@@ -1,0 +1,4 @@
+{% assign fields = 'year,medium,format,duration,dimensions,edition,status,role' | split: ',' %}
+<div class="project-meta">
+{% for field in fields %}{% assign value = page[field] %}{% if value != nil and value != empty %}<span><span class="detail-label">{{ field | capitalize }}:</span> {{ value | escape }}</span>{% endif %}{% endfor %}
+</div>

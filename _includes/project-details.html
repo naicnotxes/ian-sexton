@@ -1,0 +1,21 @@
+{% capture details %}
+{% assign sections = 'collaborators,credits,technical,exhibitions,awards,publications,links' | split: ',' %}
+{% for section in sections %}
+{% capture entries %}
+{% if section == 'technical' %}
+{% for pair in page.technical %}{% if pair[1] != nil and pair[1] != empty %}<li>{{ pair[0] | replace: '_', ' ' | capitalize | escape }}: {{ pair[1] | escape }}</li>{% endif %}{% endfor %}
+{% else %}
+{% for entry in page[section] %}
+{% capture line %}{% if entry.title or entry.name or entry.role or entry.venue or entry.year or entry.url %}
+{% if entry.role and entry.role != empty %}{{ entry.role | escape }}: {% endif %}
+{% if entry.url and entry.url != empty %}<a href="{{ entry.url | escape }}">{{ entry.title | default: entry.name | default: entry.url | escape }}</a>{% else %}{{ entry.title | default: entry.name | escape }}{% endif %}
+{% if entry.venue and entry.venue != empty %} &middot; {{ entry.venue | escape }}{% endif %}{% if entry.year and entry.year != empty %} &middot; {{ entry.year | escape }}{% endif %}
+{% elsif entry.first == nil %}{{ entry | escape }}{% endif %}{% endcapture %}
+{% assign line = line | strip %}{% if line != empty %}<li>{{ line }}</li>{% endif %}
+{% endfor %}
+{% endif %}
+{% endcapture %}
+{% assign entries = entries | strip %}{% if entries != empty %}<section><h2>{{ section | capitalize }}</h2><ul>{{ entries }}</ul></section>{% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign details = details | strip %}{% if details != empty %}<div class="project-details">{{ details }}</div>{% endif %}

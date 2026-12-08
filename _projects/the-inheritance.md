@@ -19,4 +19,19 @@ aspect_ratio: "16/9"
 
 featured: false
 current: true
+subtitle:
+status:
+format:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
+images: []
+gallery_mode: sequential
 ---

@@ -20,4 +20,19 @@ featured: false
 current: false
 
 order: 10
+subtitle:
+status:
+format:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
+images: []
+gallery_mode: sequential
 ---

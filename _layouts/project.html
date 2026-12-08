@@ -1,64 +1,21 @@
 ---
 layout: default
 ---
-
 <article class="container project-page">
-
-    <header class="project-heading">
-        <h1>{{ page.title }}</h1>
-
-        <div class="project-meta">
-            {% if page.year %}
-                <span>{{ page.year }}</span>
-            {% endif %}
-
-            {% if page.medium %}
-                <span>{{ page.medium }}</span>
-            {% endif %}
-
-            {% if page.duration %}
-                <span>{{ page.duration }}</span>
-            {% endif %}
-        </div>
-    </header>
-
-    {% if page.vimeo_embed %}
-
-        {% include vimeo.html
-            url=page.vimeo_embed
-            ratio=page.aspect_ratio
-            title=page.title %}
-
-    {% elsif page.thumbnail %}
-
-        <img
-            src="{{ page.thumbnail | relative_url }}"
-            alt="{{ page.title | escape }}"
-            class="project-image">
-
-    {% endif %}
-
-    <div class="project-description">
-        {{ content }}
-    </div>
-
-    {% if page.images %}
-    <div class="project-gallery">
-        {% for image in page.images %}
-            <img
-                src="{{ image | relative_url }}"
-                alt="{{ page.title | escape }}"
-                loading="lazy">
-        {% endfor %}
-    </div>
-    {% endif %}
-
-    <div class="project-categories">
-        {% for category in page.categories %}
-            <a href="{{ '/work/' | append: category | append: '/' | relative_url }}">
-                {{ category | capitalize }}
-            </a>
-        {% endfor %}
-    </div>
-
+  <header class="project-heading">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.subtitle and page.subtitle != empty %}<p>{{ page.subtitle | escape }}</p>{% endif %}
+    {% include project-metadata.html %}
+  </header>
+  {% if page.vimeo_embed and page.vimeo_embed != empty %}
+    {% include vimeo.html url=page.vimeo_embed ratio=page.aspect_ratio title=page.title %}
+  {% elsif page.images == nil or page.images == empty %}
+    {% if page.thumbnail and page.thumbnail != empty %}<img class="project-image" src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+  {% endif %}
+  {% assign description = content | strip %}
+  {% if description != empty %}<div class="project-description">{{ content }}</div>{% endif %}
+  {% if page.images and page.images != empty %}{% include image-gallery.html images=page.images mode=page.gallery_mode %}{% endif %}
+  {% include project-details.html %}
+  <div class="project-categories">{% for category in page.categories %}<a href="{{ '/work/' | append: category | append: '/' | relative_url }}">{{ category | capitalize }}</a>{% endfor %}</div>
 </article>
+<script src="{{ '/js/gallery.js' | relative_url }}" defer></script>

@@ -51,4 +51,18 @@ images:
     title:
     caption:
     alt:
+subtitle:
+status:
+format:
+duration:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
 ---

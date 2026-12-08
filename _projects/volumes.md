@@ -35,6 +35,21 @@ images:
 
 featured: true
 current: false
+subtitle:
+year:
+status:
+format:
+duration:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
 ---
 
 Project statement goes here.

@@ -1,0 +1,6 @@
+{% capture caption %}
+{% if include.image.title and include.image.title != empty %}<strong>{{ include.image.title | escape }}</strong>{% endif %}
+{% assign fields = 'year,medium,dimensions,edition' | split: ',' %}
+{% for field in fields %}{% assign value = include.image[field] %}{% if value != nil and value != empty %}<span>{{ field | capitalize }}: {{ value | escape }}</span>{% endif %}{% endfor %}
+{% if include.image.caption and include.image.caption != empty %}<span>{{ include.image.caption | escape }}</span>{% endif %}
+{% endcapture %}{% assign caption = caption | strip %}{% if caption != empty %}<figcaption>{{ caption }}</figcaption>{% endif %}

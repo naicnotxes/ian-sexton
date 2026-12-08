@@ -1,0 +1,13 @@
+{% assign mode = include.mode | default: 'sequential' %}
+<div class="art-gallery art-gallery--{{ mode | escape }}" data-gallery="{{ mode | escape }}">
+{% for image in include.images %}
+{% assign src = image.src | default: image %}
+<figure class="art-item">
+<a href="{{ src | relative_url }}" class="art-open" target="_blank" rel="noopener" aria-label="View full image {{ forloop.index }}">
+<img src="{{ src | relative_url }}" alt="{{ image.alt | default: image.title | default: page.title | escape }}" loading="lazy">
+</a>
+{% include image-caption.html image=image %}
+</figure>
+{% endfor %}
+{% if mode == 'slideshow' %}<div class="art-controls" hidden><button type="button" data-prev>Previous</button><span aria-live="polite" data-count></span><button type="button" data-next>Next</button></div>{% endif %}
+</div>

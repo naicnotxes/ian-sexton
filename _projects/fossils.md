@@ -7,11 +7,15 @@ categories:
 medium:
 year:
 order: 10
-thumbnail: "/img/collage/collage_01.jpg"
-gallery_mode: sequential
+thumbnail: "/img/collage/collage_05.png"
+gallery_mode: slideshow
 featured: false
 current: false
 images:
+  - src: "/img/collage/collage_05.png"
+    title:
+    caption:
+    alt:
   - src: "/img/collage/collage_01.jpg"
     title:
     caption:
@@ -24,8 +28,18 @@ images:
     title:
     caption:
     alt:
-  - src: "/img/collage/collage_05.png"
-    title:
-    caption:
-    alt:
+subtitle:
+status:
+format:
+duration:
+dimensions:
+edition:
+role:
+collaborators: []
+credits: []
+technical: {}
+exhibitions: []
+awards: []
+publications: []
+links: []
 ---
