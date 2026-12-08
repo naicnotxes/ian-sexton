@@ -1,4 +1,25 @@
 ---
 title: About
 ---
-<section class="container py-4"><div class="prose">{% include bio.html %}{% include statement.html %}</div></section>
+
+<article class="container py-4">
+
+    <div class="prose about-page">
+
+        <section class="about-section">
+
+            {% include bio.html %}
+
+        </section>
+
+        <section class="about-section">
+
+            {% include statement.html %}
+
+        </section>
+
+        {% include profile.html %}
+
+    </div>
+
+</article>

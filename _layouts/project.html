@@ -16,6 +16,31 @@ layout: default
   {% if description != empty %}<div class="project-description">{{ content }}</div>{% endif %}
   {% if page.images and page.images != empty %}{% include image-gallery.html images=page.images mode=page.gallery_mode %}{% endif %}
   {% include project-details.html %}
-  <div class="project-categories">{% for category in page.categories %}<a href="{{ '/work/' | append: category | append: '/' | relative_url }}">{{ category | capitalize }}</a>{% endfor %}</div>
+  <div class="project-categories">
+
+    {% for key in page.categories %}
+
+        {% assign category = site.data.categories
+            | where: "key", key
+            | first %}
+
+        {% assign default_url = '/work/'
+            | append: key
+            | append: '/' %}
+
+        {% assign category_url = category.url
+            | default: default_url %}
+
+        {% unless category_url == page.url %}
+
+            <a href="{{ category_url | relative_url }}">
+                {{ category.title | default: key | escape }}
+            </a>
+
+        {% endunless %}
+
+    {% endfor %}
+
+</div>
 </article>
 <script src="{{ '/js/gallery.js' | relative_url }}" defer></script>

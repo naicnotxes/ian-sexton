@@ -1,4 +1,62 @@
 ---
 title: Teaching
 ---
-<section class="container py-4"><h1>{{ page.title }}</h1>{% assign items = site.resources %}{% include gallery.html items=items %}</section>
+
+<section class="container py-4">
+
+    <h1>{{ page.title }}</h1>
+
+    {% assign resources = site.resources | sort: "order" %}
+
+    {% if resources.size > 0 %}
+
+        {% for category in site.data.teaching %}
+
+            {% assign items = resources
+                | where_exp: "r",
+                  "r.categories contains category.key" %}
+
+            {% if items.size > 0 %}
+
+                <section class="teaching-group">
+
+                    <h2>{{ category.title }}</h2>
+
+                    {% for resource in items %}
+
+                        <a class="resource-row"
+                           href="{{ resource.url | relative_url }}">
+
+                            <div>
+                                <div class="resource-title">
+                                    {{ resource.title | escape }}
+                                </div>
+
+                                {% if resource.summary %}
+                                    <div class="resource-summary">
+                                        {{ resource.summary | escape }}
+                                    </div>
+                                {% endif %}
+                            </div>
+
+                            <span aria-hidden="true">&rarr;</span>
+
+                        </a>
+
+                    {% endfor %}
+
+                </section>
+
+            {% endif %}
+
+        {% endfor %}
+
+    {% else %}
+
+        <p class="text-muted mt-4">
+            Teaching resources forthcoming.
+        </p>
+
+    {% endif %}
+
+</section>

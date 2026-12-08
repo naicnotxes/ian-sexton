@@ -1,12 +1,35 @@
-- /img/volumes/thesis-6.jpg
-- /img/ntsa/2_post-industrial_service_economics.jpg
-- /img/lightscapes/lightscape-045.jpg
-- /img/manifestations/007_7.JPG
-- /img/film_stills/gait.png
-- /img/film_stills/wetlands.png
-- /img/film_stills/mnemonical.png
-- /img/film_stills/frequency_response.jpg
-- /img/film_stills/wonderland.png
-- /img/film_stills/katherine.jpg
-- /img/film_stills/show_reel.png
-- /img/film_stills/across_the_pond.jpg
+- image: /img/volumes/thesis-6.jpg
+  project: volumes
+
+- image: /img/ntsa/2_post-industrial_service_economics.jpg
+  project: ntsa
+
+- image: /img/lightscapes/lightscape-045.jpg
+  project: lightscapes
+
+- image: /img/manifestations/007_7.JPG
+  project: manifestations
+
+- image: /img/film_stills/gait.png
+  project: gait
+
+- image: /img/film_stills/wetlands.png
+  project: wetlands
+
+- image: /img/film_stills/mnemonical.png
+  project: mnemonical
+
+- image: /img/film_stills/frequency_response.jpg
+  project: frequency-response
+
+- image: /img/film_stills/wonderland.png
+  project: wonderland
+
+- image: /img/film_stills/katherine.jpg
+  project: katherine
+
+- image: /img/film_stills/show_reel.png
+  project: show-reel
+
+- image: /img/film_stills/across_the_pond.jpg
+  project: across-the-ponds

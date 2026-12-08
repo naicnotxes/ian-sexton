@@ -1,0 +1,87 @@
+{% assign profile = site.data.profile %}
+
+{% if profile.cv and profile.cv != empty %}
+
+    <section class="about-section">
+
+        <h2>Curriculum Vitae</h2>
+
+        <a href="{{ profile.cv | relative_url }}">
+            Download CV (PDF)
+        </a>
+
+    </section>
+
+{% endif %}
+
+
+{% if profile.affiliations.size > 0 %}
+
+    <section class="about-section">
+
+        <h2>Affiliations</h2>
+
+        {% for affiliation in profile.affiliations %}
+
+            <div class="mb-3">
+
+                {% if affiliation.url and affiliation.url != empty %}
+
+                    <a href="{{ affiliation.url | escape }}">
+                        {{ affiliation.name | escape }}
+                    </a>
+
+                {% else %}
+
+                    {{ affiliation.name | escape }}
+
+                {% endif %}
+
+                {% if affiliation.role and affiliation.role != empty %}
+
+                    <div class="text-secondary small">
+                        {{ affiliation.role | escape }}
+                    </div>
+
+                {% endif %}
+
+            </div>
+
+        {% endfor %}
+
+    </section>
+
+{% endif %}
+
+
+{% assign valid_links = profile.links | where_exp: "link", "link.url and link.url != empty" %}
+
+{% if profile.email or valid_links.size > 0 %}
+
+    <section class="about-section">
+
+        <h2>Contact</h2>
+
+        {% if profile.email and profile.email != empty %}
+
+            <p>
+                <a href="mailto:{{ profile.email | escape }}">
+                    {{ profile.email | escape }}
+                </a>
+            </p>
+
+        {% endif %}
+
+        {% for link in valid_links %}
+
+            <div>
+                <a href="{{ link.url | escape }}">
+                    {{ link.title | escape }}
+                </a>
+            </div>
+
+        {% endfor %}
+
+    </section>
+
+{% endif %}

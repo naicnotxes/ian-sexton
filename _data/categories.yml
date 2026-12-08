@@ -12,11 +12,13 @@
   key: volumes
   cover: /img/volumes/thesis-6.jpg
   group: collection
+  url: /work/projects/volumes/
 
 - title: Fossils
   key: fossils
   cover: /img/collage/collage_01.jpg
   group: collection
+  url: /work/projects/fossils/
 
 - title: Educational
   key: educational

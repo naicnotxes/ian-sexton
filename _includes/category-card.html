@@ -1,8 +1,11 @@
 {% assign category = include.category %}
 
-{% assign category_url = '/work/'
+{% assign default_url = '/work/'
     | append: category.key
     | append: '/' %}
+
+{% assign category_url = category.url
+    | default: default_url %}
 
 <a class="category-card"
    href="{{ category_url | relative_url }}">
@@ -25,7 +28,7 @@
     </div>
 
     <div class="category-title">
-        {{ category.title }}
+        {{ category.title | escape }}
     </div>
 
 </a>

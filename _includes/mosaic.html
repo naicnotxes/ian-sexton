@@ -1,0 +1,53 @@
+<section class="container" aria-label="Selected work">
+
+    <div class="row mosaic row-cols-2 row-cols-md-3 row-cols-lg-4">
+
+        {% for item in site.data.mosaic %}
+
+            {% assign image_path = item.image | default: item %}
+            {% assign project = nil %}
+
+            {% if item.project %}
+
+                {% assign project_url = '/work/projects/'
+                    | append: item.project
+                    | append: '/' %}
+
+                {% assign project = site.projects
+                    | where: "url", project_url
+                    | first %}
+
+            {% endif %}
+
+            {% assign image_alt = image_path
+                | split: '/'
+                | last
+                | split: '.'
+                | first
+                | replace: '_', ' '
+                | replace: '-', ' ' %}
+
+            <div class="col">
+
+                {% if project %}
+                    <a class="mosaic-link"
+                       href="{{ project.url | relative_url }}"
+                       aria-label="{{ project.title | escape }}">
+                {% endif %}
+
+                <img
+                    src="{{ image_path | relative_url }}"
+                    alt="{{ item.alt | default: project.title | default: image_alt | escape }}"
+                    loading="lazy">
+
+                {% if project %}
+                    </a>
+                {% endif %}
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>

@@ -1,7 +1,22 @@
 ---
 title: Home
 ---
-<img class="hero-image" src="{{ '/img/plovers.jpg' | relative_url }}" alt="Plovers">
-<section class="container py-5"><div class="prose">{% include statement.html %}</div></section>
-<section class="container" aria-label="Selected work"><div class="row mosaic row-cols-2 row-cols-md-3 row-cols-lg-4">{% for image in site.data.mosaic %}<div class="col"><img src="{{ image | relative_url }}" alt="{{ image | split: '/' | last | split: '.' | first | replace: '_', ' ' | replace: '-', ' ' | escape }}" loading="lazy"></div>{% endfor %}</div></section>
-<section class="container py-5"><div class="prose">{% include bio.html %}</div></section>
+
+<img
+    class="hero-image"
+    src="{{ '/img/plovers.jpg' | relative_url }}"
+    alt="Plovers">
+
+<section class="container py-5">
+    <div class="prose">
+        {% include statement.html %}
+    </div>
+</section>
+
+{% include mosaic.html %}
+
+<section class="container py-5">
+    <div class="prose">
+        {% include bio.html %}
+    </div>
+</section>
