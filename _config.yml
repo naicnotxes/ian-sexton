@@ -4,7 +4,7 @@ url: https://www.ian-sexton.com
 baseurl: ""
 markdown: kramdown
 plugins: [jekyll-seo-tag, jekyll-sitemap]
-exclude: [Gemfile, Gemfile.lock, README.md, setup-portfolio.sh]
+exclude: [Gemfile, Gemfile.lock, README.md, setup-portfolio.sh, _commands.md, _scripts/, _templates/]
 collections:
   projects:
     output: true
