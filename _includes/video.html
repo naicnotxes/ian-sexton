@@ -1,0 +1,17 @@
+{% if include.url and include.url != empty %}
+
+<div class="vimeo-player"
+     style="aspect-ratio: {{ include.ratio | default: '16/9' }};">
+
+    <iframe
+        src="{{ include.url | escape }}"
+        title="{{ include.title | default: 'Video' | escape }}"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        loading="lazy">
+    </iframe>
+
+</div>
+
+{% endif %}

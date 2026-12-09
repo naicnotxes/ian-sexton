@@ -3,7 +3,7 @@ title: Volumes
 layout: project
 
 categories:
-  - still
+  - moving
   - volumes
 
 medium: Photography
