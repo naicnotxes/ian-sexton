@@ -1,41 +1,58 @@
 name: Deploy Jekyll
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: pages
   cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.4'
           bundler-cache: true
+
       - uses: actions/configure-pages@v5
         id: pages
-      - run: |
+
+      - name: Build Jekyll website
+        run: |
+          printf 'url: "%s"\nbaseurl: "%s"\n' \
+            "$PAGES_ORIGIN" "$PAGES_BASE_PATH" > /tmp/pages-config.yml
+
           bundle exec jekyll build \
-            --baseurl "${{ steps.pages.outputs.base_path }}" \
-          --url "${{ steps.pages.outputs.origin }}"
+            --config _config.yml,/tmp/pages-config.yml
         env:
           JEKYLL_ENV: production
+          PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
