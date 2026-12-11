@@ -329,3 +329,8 @@ Resume in this order:
 - [ ] Verify GitHub Actions deployment and custom domain migration.
 
 This manual reflects the supplied source snippets and reported successful tests, not a fresh repository inspection. Exact installed upgrade-script internals, deployment workflow and full metadata rendering have not been independently verified. No repository or DNS changes are made by this document.
+
+
+## Practice and classification navigation
+
+The Work page uses `_data/practices.yml` for Moving, Still and Spatial covers and `_data/selected-work.yml` for ordered project slugs. Projects use `practice: [moving]` (multiple values allowed) and `categories: [experimental]` for classifications. `_data/categories.yml` defines the practice associated with each classification. Add a collection page with matching `practice` and `category` front matter for new classifications. Older category documentation above is superseded by this section. Project URLs remain unchanged.

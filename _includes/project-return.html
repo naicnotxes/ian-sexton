@@ -1,0 +1,51 @@
+{% assign practice_key = page.practice | first %}
+
+{% assign practice = site.data.practices
+    | where: "key", practice_key
+    | first %}
+
+{% if practice %}
+
+    <nav class="project-return" aria-label="Return to portfolio">
+
+        {% assign practice_url = '/work/'
+            | append: practice.key
+            | append: '/' %}
+
+        <a href="{{ practice_url | relative_url }}">
+            {{ practice.title | escape }}
+        </a>
+
+        {% for key in page.categories %}
+
+            {% assign category = site.data.categories
+                | where: "key", key
+                | first %}
+
+            {% if category and category.practices contains practice_key %}
+
+                {% assign category_url = '/work/'
+                    | append: category.key
+                    | append: '/' %}
+
+                <span class="return-separator" aria-hidden="true">/</span>
+
+                <a href="{{ category_url | relative_url }}">
+                    {{ category.title | escape }}
+                </a>
+
+                {% break %}
+
+            {% endif %}
+
+        {% endfor %}
+
+    </nav>
+
+{% elsif page.collection == "current" %}
+
+    <nav class="project-return" aria-label="Return to current projects">
+        <a href="{{ '/current/' | relative_url }}">Current</a>
+    </nav>
+
+{% endif %}

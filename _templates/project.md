@@ -1,10 +1,11 @@
 ---
 title: Example project
 published: false
-categories: [moving, experimental]
-thumbnail: /img/film_stills/gait.png
+categories:
+- experimental
+thumbnail: "/img/film_stills/gait.png"
 vimeo_embed:
-aspect_ratio: "16/9"
+aspect_ratio: 16/9
 subtitle:
 year:
 status:
@@ -23,5 +24,6 @@ publications: []
 links: []
 images: []
 gallery_mode: sequential
+practice: []
 ---
 Add a description here. Rename this file and set published: true when ready.

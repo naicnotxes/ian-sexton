@@ -4,7 +4,7 @@ title: Current Projects
 
 <section class="container py-4">
 
-    <h1>{{ page.title }}</h1>
+    <h1 class="visually-hidden">{{ page.title | escape }}</h1>
 
     {% assign active = site.projects
         | where: "current", true
@@ -14,7 +14,7 @@ title: Current Projects
         | sort: "order" %}
 
     {% if active.size > 0 %}
-        <div class="mt-4 mb-5">
+        <div class="mb-5">
             {% include gallery.html items=active %}
         </div>
     {% endif %}

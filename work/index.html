@@ -1,47 +1,21 @@
 ---
 title: Work
 ---
-
-<section class="container py-4">
-
-    <h1>Work</h1>
-
-    {% include work-nav.html %}
-
-    {% assign primary = site.data.categories
-        | where: "group", "primary" %}
-
-    <div class="row g-3 mb-5">
-
-        {% for category in primary %}
-
-            <div class="col-12 col-md-6">
-
-                {% include category-card.html
-                    category=category %}
-
-            </div>
-
-        {% endfor %}
-
-    </div>
-
-    {% assign collections = site.data.categories
-        | where: "group", "collection" %}
-
-    <div class="row g-3 row-cols-2 row-cols-md-3">
-
-        {% for category in collections %}
-
-            <div class="col">
-
-                {% include category-card.html
-                    category=category %}
-
-            </div>
-
-        {% endfor %}
-
-    </div>
-
+<section class="container py-4 work-landing">
+  <h1 class="visually-hidden">Work</h1>
+  <div class="row g-3 row-cols-1 row-cols-md-3 practice-cards mb-5">
+    {% for practice in site.data.practices %}
+      <div class="col">{% include category-card.html category=practice %}</div>
+    {% endfor %}
+  </div>
+  {% assign selected = '' | split: ',' %}
+  {% for slug in site.data.selected-work %}
+    {% assign url = '/work/projects/' | append: slug | append: '/' %}
+    {% assign match = site.projects | where: 'url', url %}
+    {% assign selected = selected | concat: match %}
+  {% endfor %}
+  {% if selected.size > 0 %}
+    <h2 class="mb-3">Selected Projects</h2>
+    {% include gallery.html items=selected %}
+  {% endif %}
 </section>

@@ -1,46 +1,29 @@
-- title: Moving
-  key: moving
-  cover: /img/film_stills/show_reel.png
-  group: primary
-
-- title: Still
-  key: still
-  cover: /img/manifestations/007_7.JPG
-  group: primary
-
-- title: Volumes
-  key: volumes
-  cover: /img/volumes/thesis-6.jpg
-  group: collection
-  url: /work/projects/volumes/
-
-- title: Fossils
-  key: fossils
-  cover: /img/collage/collage_05.png
-  group: collection
-  url: /work/projects/fossils/
-
-- title: Educational
-  key: educational
-  cover:
-  group: collection
-
-- title: Narrative
-  key: narrative
-  cover: /img/film_stills/katherine.jpg
-  group: collection
-
-- title: Documentary
-  key: documentary
-  cover: /img/film_stills/the_inheritance.jpg
-  group: collection
-
-- title: Commercial
-  key: commercial
-  cover:
-  group: collection
-
+---
 - title: Experimental
   key: experimental
-  cover: /img/film_stills/frequency_response.jpg
-  group: collection
+  practices:
+  - moving
+- title: Narrative
+  key: narrative
+  practices:
+  - moving
+- title: Documentary
+  key: documentary
+  practices:
+  - moving
+- title: Commercial
+  key: commercial
+  practices:
+  - moving
+- title: Educational
+  key: educational
+  practices:
+  - moving
+- title: Photography
+  key: photography
+  practices:
+  - still
+- title: Mixed Media
+  key: mixed-media
+  practices:
+  - still

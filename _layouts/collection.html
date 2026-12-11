@@ -1,29 +1,18 @@
 ---
 layout: default
 ---
-
-<section class="container py-4">
-
-    <h1>{{ page.title }}</h1>
-
-    {% include work-nav.html %}
-
-    {{ content }}
-
-    {% assign items = site.projects
-        | where_exp: 'p', 'p.categories contains page.category'
-        | sort: 'order' %}
-
-    {% if items.size > 0 %}
-
-        {% include gallery.html items=items %}
-
-    {% else %}
-
-        <p class="text-muted py-4">
-            Works forthcoming.
-        </p>
-
-    {% endif %}
-
+<section class="container py-4 practice-page">
+  <h1 class="visually-hidden">{{ page.title | escape }}</h1>
+  {% include work-nav.html %}
+  {{ content }}
+  {% assign items = site.projects | where_exp: 'p', 'p.practice contains page.practice' %}
+  {% if page.category %}
+    {% assign items = items | where_exp: 'p', 'p.categories contains page.category' %}
+  {% endif %}
+  {% assign items = items | sort: 'order' %}
+  {% if items.size > 0 %}
+    {% include gallery.html items=items %}
+  {% else %}
+    <p class="text-muted py-4">Works forthcoming.</p>
+  {% endif %}
 </section>

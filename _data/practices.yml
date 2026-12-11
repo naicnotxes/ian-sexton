@@ -1,11 +1,10 @@
+---
 - title: Moving
   key: moving
-  cover: /img/film_stills/show_reel.png
-
+  cover: "/img/film_stills/guardian-06.jpg"
 - title: Still
   key: still
-  cover: /img/manifestations/007_7.JPG
-
+  cover: "/img/manifestations/007_7.JPG"
 - title: Spatial
   key: spatial
-  cover: /img/volumes/thesis-6.jpg
+  cover: "/img/volumes/thesis-6.jpg"

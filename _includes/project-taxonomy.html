@@ -1,0 +1,10 @@
+<div class="project-categories">
+  {% for key in page.practice %}
+    {% assign entry = site.data.practices | where: 'key', key | first %}
+    {% if entry %}<a href="{{ '/work/' | append: key | append: '/' | relative_url }}">{{ entry.title | escape }}</a>{% endif %}
+  {% endfor %}
+  {% for key in page.categories %}
+    {% assign entry = site.data.categories | where: 'key', key | first %}
+    {% if entry %}<a href="{{ '/work/' | append: key | append: '/' | relative_url }}">{{ entry.title | escape }}</a>{% endif %}
+  {% endfor %}
+</div>

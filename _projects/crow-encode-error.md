@@ -1,24 +1,23 @@
 ---
-title: "Crow - Encode Error"
+title: Crow - Encode Error
 layout: project
 categories:
-  - moving
-  - experimental
+- experimental
 medium: Moving Image
 order: 70
-thumbnail: /img/film_stills/crow_encode_error.png
-vimeo_embed: "https://player.vimeo.com/video/382914939?h=ab31fb2e41&autopause=0&player_id=0&app_id=58479"
-aspect_ratio: "16/9"
+thumbnail: "/img/film_stills/crow_encode_error.png"
+vimeo_embed: https://player.vimeo.com/video/382914939?h=ab31fb2e41&autopause=0&player_id=0&app_id=58479
+aspect_ratio: 16/9
 featured: false
 current: false
 subtitle:
-year:
+year: 2021
 status:
 format:
-duration:
+duration: "0:58"
 dimensions:
 edition:
-role:
+role: Director
 collaborators: []
 credits: []
 technical: {}
@@ -28,4 +27,6 @@ publications: []
 links: []
 images: []
 gallery_mode: sequential
+practice:
+- moving
 ---

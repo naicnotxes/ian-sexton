@@ -9,7 +9,7 @@
 
                 <div class="project-thumb-frame">
 
-                    {% if project.thumbnail %}
+                    {% if project.thumbnail and project.thumbnail != empty %}
 
                         <img
                             class="project-thumb"
@@ -25,20 +25,23 @@
                     {{ project.title | escape }}
                 </div>
 
-                {% if project.year or project.duration %}
+                {% assign year = project.year | append: '' | strip %}
+                {% assign duration = project.duration | append: '' | strip %}
+
+                {% if year != empty or duration != empty %}
 
                     <div class="project-card-meta">
 
-                        {% if project.year %}
-                            {{ project.year }}
+                        {% if year != empty %}
+                            {{ year | escape }}
                         {% endif %}
 
-                        {% if project.year and project.duration %}
+                        {% if year != empty and duration != empty %}
                             &middot;
                         {% endif %}
 
-                        {% if project.duration %}
-                            {{ project.duration }}
+                        {% if duration != empty %}
+                            {{ duration | escape }}
                         {% endif %}
 
                     </div>

@@ -1,24 +1,53 @@
-<nav class="work-nav" aria-label="Work categories">
+<nav class="work-nav practice-nav" aria-label="Artistic practices">
 
-    {% for category in site.data.categories %}
+    {% for practice in site.data.practices %}
 
-        {% assign default_url = '/work/'
-            | append: category.key
-            | append: '/' %}
+        {% assign url = '/work/' | append: practice.key | append: '/' %}
 
-        {% assign category_url = category.url
-            | default: default_url %}
-
-        <a href="{{ category_url | relative_url }}"
-           {% if page.category == category.key or page.url == category_url %}
+        <a href="{{ url | relative_url }}"
+           {% if page.practice == practice.key %}
                class="active"
-               aria-current="page"
+               {% unless page.category %}aria-current="page"{% endunless %}
            {% endif %}>
 
-            {{ category.title }}
+            {{ practice.title | escape }}
 
         </a>
 
     {% endfor %}
 
 </nav>
+
+{% assign classifications = site.data.categories
+    | where_exp: 'c', 'c.practices contains page.practice' %}
+
+{% if classifications.size > 0 %}
+
+    <nav class="work-nav classification-nav"
+         aria-label="Work classifications">
+
+        {% assign all_url = '/work/' | append: page.practice | append: '/' %}
+
+        <a href="{{ all_url | relative_url }}"
+           {% unless page.category %}
+               class="active" aria-current="page"
+           {% endunless %}>All</a>
+
+        {% for category in classifications %}
+
+            {% assign url = '/work/' | append: category.key | append: '/' %}
+
+            <a href="{{ url | relative_url }}"
+               {% if page.category == category.key %}
+                   class="active" aria-current="page"
+               {% endif %}>
+
+                {{ category.title | escape }}
+
+            </a>
+
+        {% endfor %}
+
+    </nav>
+
+{% endif %}

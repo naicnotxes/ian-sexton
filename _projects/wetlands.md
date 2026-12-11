@@ -1,24 +1,23 @@
 ---
-title: "Wetlands"
+title: Wetlands
 layout: project
 categories:
-  - moving
-  - experimental
+- experimental
 medium: Moving Image
 order: 60
-thumbnail: /img/film_stills/wetlands.png
-vimeo_embed: "https://player.vimeo.com/video/455254539?h=321f7789c5&autopause=0&player_id=0&app_id=58479"
-aspect_ratio: "16/9"
+thumbnail: "/img/film_stills/wetlands.png"
+vimeo_embed: https://player.vimeo.com/video/455254539?h=321f7789c5&autopause=0&player_id=0&app_id=58479
+aspect_ratio: 16/9
 featured: false
 current: false
 subtitle:
-year:
+year: 2022
 status:
-format:
-duration:
+format: Found Footage
+duration: 0:50
 dimensions:
 edition:
-role:
+role: Director
 collaborators: []
 credits: []
 technical: {}
@@ -28,4 +27,6 @@ publications: []
 links: []
 images: []
 gallery_mode: sequential
+practice:
+- moving
 ---

@@ -1,4 +1,34 @@
-<header class="container-fluid px-4 py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
-<a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-<nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">{% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}</nav>
+<header class="site-header container-fluid px-4 py-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+
+    <a class="site-name" href="{{ '/' | relative_url }}">
+        {{ site.title | escape }}
+    </a>
+
+    <nav class="main-nav d-flex flex-wrap gap-3"
+         aria-label="Main navigation">
+
+        {% assign current_section = page.url | split: '/' | slice: 1 | first %}
+
+        {% for item in site.data.navigation %}
+
+            {% assign nav_section = item.url | split: '/' | slice: 1 | first %}
+
+            <a href="{{ item.url | relative_url }}"
+               {% if current_section == nav_section %}
+                   class="active"
+                   {% if page.url == item.url %}
+                       aria-current="page"
+                   {% else %}
+                       aria-current="location"
+                   {% endif %}
+               {% endif %}>
+
+                {{ item.title | escape }}
+
+            </a>
+
+        {% endfor %}
+
+    </nav>
+
 </header>

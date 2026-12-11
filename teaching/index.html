@@ -4,7 +4,7 @@ title: Teaching
 
 <section class="container py-4">
 
-    <h1>{{ page.title }}</h1>
+    <h1 class="visually-hidden">{{ page.title | escape }}</h1>
 
     {% assign resources = site.resources | sort: "order" %}
 
