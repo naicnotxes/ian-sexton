@@ -1,0 +1,3042 @@
+{
+  "/img/collage/collage_01.jpg": {
+    "sha256": "25256d25ea62bd0c045099321b1e91380840ee796e023b1e2a94e09f24d3d1ee",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/collage/collage_01.jpg.webp",
+        "width": 396,
+        "height": 285,
+        "bytes": 44250,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/collage/collage_01.jpg.webp",
+        "width": 396,
+        "height": 285,
+        "bytes": 49374,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/collage/collage_01.jpg.webp",
+        "width": 396,
+        "height": 285,
+        "bytes": 49374,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/collage/collage_01.jpg.webp",
+        "width": 396,
+        "height": 285,
+        "bytes": 58686,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/collage/collage_02.jpg": {
+    "sha256": "6119d3d8bbd6c24d785f56066d8f47aee503ebc350fd2e40e4fcf9b00086c0cb",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/collage/collage_02.jpg.webp",
+        "width": 393,
+        "height": 327,
+        "bytes": 47030,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/collage/collage_02.jpg.webp",
+        "width": 393,
+        "height": 327,
+        "bytes": 52002,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/collage/collage_02.jpg.webp",
+        "width": 393,
+        "height": 327,
+        "bytes": 52002,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/collage/collage_02.jpg.webp",
+        "width": 393,
+        "height": 327,
+        "bytes": 63302,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/collage/collage_04.jpg": {
+    "sha256": "dfbc6f7d022652142b7764d9be43fc67f732cb25cc38da7e08312fa38efc2fb0",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/collage/collage_04.jpg.webp",
+        "width": 463,
+        "height": 343,
+        "bytes": 52526,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/collage/collage_04.jpg.webp",
+        "width": 463,
+        "height": 343,
+        "bytes": 59186,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/collage/collage_04.jpg.webp",
+        "width": 463,
+        "height": 343,
+        "bytes": 59186,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/collage/collage_04.jpg.webp",
+        "width": 463,
+        "height": 343,
+        "bytes": 72110,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/collage/collage_05.png": {
+    "sha256": "9450620aade1bc15f5402f2494170a4bfc969dcdf0d58dbf7705795d8cf9f1c7",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/collage/collage_05.png.webp",
+        "width": 477,
+        "height": 480,
+        "bytes": 71076,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/collage/collage_05.png.webp",
+        "width": 500,
+        "height": 503,
+        "bytes": 78656,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/collage/collage_05.png.webp",
+        "width": 500,
+        "height": 503,
+        "bytes": 78656,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/collage/collage_05.png.webp",
+        "width": 500,
+        "height": 503,
+        "bytes": 94624,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/across_the_pond.jpg": {
+    "sha256": "7f2b0decbd51b03a4820e912d4a5c30a5c344469250dd65a291c3605c35d86bc",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/across_the_pond.jpg.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 3130,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/across_the_pond.jpg.webp",
+        "width": 800,
+        "height": 448,
+        "bytes": 6214,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/across_the_pond.jpg.webp",
+        "width": 1200,
+        "height": 672,
+        "bytes": 11146,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/across_the_pond.jpg.webp",
+        "width": 2560,
+        "height": 1434,
+        "bytes": 58702,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/agx_corpse.png": {
+    "sha256": "876d02ac4dceae9f4c804442615f18a30a4772a8ce24c769f305fa8022789d3c",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/agx_corpse.png.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 14496,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/agx_corpse.png.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 33062,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/agx_corpse.png.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 57470,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/agx_corpse.png.webp",
+        "width": 2560,
+        "height": 1600,
+        "bytes": 264332,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/aperture_still.png": {
+    "sha256": "6fae0dfbd8b404633ff42c7be4ec0bb3cec4b152e963fa6b47aee0bf5187387c",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/aperture_still.png.webp",
+        "width": 480,
+        "height": 268,
+        "bytes": 9710,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/aperture_still.png.webp",
+        "width": 800,
+        "height": 447,
+        "bytes": 20816,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/aperture_still.png.webp",
+        "width": 1200,
+        "height": 671,
+        "bytes": 34814,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/aperture_still.png.webp",
+        "width": 2364,
+        "height": 1322,
+        "bytes": 115848,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/coming_soon.png": {
+    "sha256": "cd8cdfc29795d84ac729862a1987fb54fc0ed1afb4de7f13010e92609a5bcc2b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/coming_soon.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 3008,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/coming_soon.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 4732,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/coming_soon.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 6930,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/coming_soon.png.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 12898,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/crow_encode_error.png": {
+    "sha256": "41d2f29c6ac21e4302b2049a19b1f1943f013f6fd389ade95f242fccd83299ad",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/crow_encode_error.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 7830,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/crow_encode_error.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 18372,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/crow_encode_error.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 32466,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/crow_encode_error.png.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 114714,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/dof-still.png": {
+    "sha256": "10615e36d20a837c850fd1706006a2584b72462eb4797adf4528f26a2e5ea64d",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/dof-still.png.webp",
+        "width": 480,
+        "height": 283,
+        "bytes": 8804,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/dof-still.png.webp",
+        "width": 800,
+        "height": 472,
+        "bytes": 20430,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/dof-still.png.webp",
+        "width": 1200,
+        "height": 708,
+        "bytes": 37602,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/dof-still.png.webp",
+        "width": 2560,
+        "height": 1510,
+        "bytes": 191344,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/fatigue.png": {
+    "sha256": "ae05fc9ee1dea159d012b864341d017ed7b1118c2c28e22c9256846ac7aaf098",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/fatigue.png.webp",
+        "width": 480,
+        "height": 253,
+        "bytes": 26888,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/fatigue.png.webp",
+        "width": 800,
+        "height": 422,
+        "bytes": 88962,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/fatigue.png.webp",
+        "width": 1200,
+        "height": 633,
+        "bytes": 194924,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/fatigue.png.webp",
+        "width": 2560,
+        "height": 1350,
+        "bytes": 869054,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/fortnight.jpg": {
+    "sha256": "6d059bf6aa619a66505e3d331794456fe58aa1c7ca2d23188d7179b142a65aa6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/fortnight.jpg.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 10106,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/fortnight.jpg.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 33972,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/fortnight.jpg.webp",
+        "width": 1200,
+        "height": 676,
+        "bytes": 68914,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/fortnight.jpg.webp",
+        "width": 2560,
+        "height": 1441,
+        "bytes": 289700,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/fragmentation.jpg": {
+    "sha256": "60461f1f80e868c506ff572a1da32d45ef51077dc834a87c02cb7e9fb5e274e7",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/fragmentation.jpg.webp",
+        "width": 480,
+        "height": 343,
+        "bytes": 19680,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/fragmentation.jpg.webp",
+        "width": 800,
+        "height": 572,
+        "bytes": 39714,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/fragmentation.jpg.webp",
+        "width": 1200,
+        "height": 858,
+        "bytes": 62036,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/fragmentation.jpg.webp",
+        "width": 1977,
+        "height": 1413,
+        "bytes": 146662,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/frequency_response.jpg": {
+    "sha256": "583eff38f945f57c033ee790d5156dbc79aa0df4bb502c8d7c608f1ce0e145f6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/frequency_response.jpg.webp",
+        "width": 480,
+        "height": 268,
+        "bytes": 12962,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/frequency_response.jpg.webp",
+        "width": 800,
+        "height": 447,
+        "bytes": 33618,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/frequency_response.jpg.webp",
+        "width": 1200,
+        "height": 671,
+        "bytes": 56196,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/frequency_response.jpg.webp",
+        "width": 2560,
+        "height": 1432,
+        "bytes": 230010,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/guardian-06.jpg": {
+    "sha256": "46271ffdf9cf3fd5bc7676ac523b2610672aff688f33759edf090ba3591c4264",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/guardian-06.jpg.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 15580,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/guardian-06.jpg.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 36058,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/guardian-06.jpg.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 65028,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/guardian-06.jpg.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 240944,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/irene.png": {
+    "sha256": "9762561f208885668b821fe7bd95b91dee785cde6f190f02c7e3136fe5a0e614",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/irene.png.webp",
+        "width": 480,
+        "height": 202,
+        "bytes": 5402,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/irene.png.webp",
+        "width": 800,
+        "height": 337,
+        "bytes": 11236,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/irene.png.webp",
+        "width": 1200,
+        "height": 505,
+        "bytes": 18448,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/irene.png.webp",
+        "width": 2551,
+        "height": 1074,
+        "bytes": 81648,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/katherine.jpg": {
+    "sha256": "314e0f7c45ea90cfccd488d0cb3cb0a0e33d4cbe0f5c08205407dabf28b23de7",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/katherine.jpg.webp",
+        "width": 480,
+        "height": 202,
+        "bytes": 5432,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/katherine.jpg.webp",
+        "width": 800,
+        "height": 337,
+        "bytes": 11572,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/katherine.jpg.webp",
+        "width": 1200,
+        "height": 506,
+        "bytes": 17802,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/katherine.jpg.webp",
+        "width": 1920,
+        "height": 809,
+        "bytes": 47370,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/lecture.png": {
+    "sha256": "0b8f14cd4c326019d07b0c7b5c6b222395f3bf4ab50d30aedf78860265dcd1d4",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/lecture.png.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 10908,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/lecture.png.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 24766,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/lecture.png.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 42368,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/lecture.png.webp",
+        "width": 2560,
+        "height": 1600,
+        "bytes": 150868,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/macroblocking.png": {
+    "sha256": "117cc459a18d604a38c03c9535131f56d7bc1d32aaa93195f4163db91f5b165a",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/macroblocking.png.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 35468,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/macroblocking.png.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 92774,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/macroblocking.png.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 181738,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/macroblocking.png.webp",
+        "width": 2560,
+        "height": 2560,
+        "bytes": 836808,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/mechanistics.png": {
+    "sha256": "9116681c86ff784ecaba642b19807f0d349dca75cfb2c0697ced03d623398591",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/mechanistics.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 27762,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/mechanistics.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 60066,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/mechanistics.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 107432,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/mechanistics.png.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 488586,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/mnemonical.png": {
+    "sha256": "4d1cd673c6ba296c60eb6ed8f29d0bbc553736badcd00c962b2be70a202bc770",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/mnemonical.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 1870,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/mnemonical.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 3890,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/mnemonical.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 7302,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/mnemonical.png.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 30692,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/phase_shift.jpg": {
+    "sha256": "f9895bb385188b16c09fe030a2d47879880b9a2469396f796a99f18fd9a252cf",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/phase_shift.jpg.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 26108,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/phase_shift.jpg.webp",
+        "width": 800,
+        "height": 448,
+        "bytes": 68664,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/phase_shift.jpg.webp",
+        "width": 1200,
+        "height": 672,
+        "bytes": 128294,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/phase_shift.jpg.webp",
+        "width": 2560,
+        "height": 1434,
+        "bytes": 424128,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/show_reel.png": {
+    "sha256": "ce5289ba392d2928b0a4ae8a13bb1786604acf927d1ea23e0636fecc13b03cf6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/show_reel.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 6286,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/show_reel.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 13732,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/show_reel.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 22170,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/show_reel.png.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 73782,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/spectrum_analysis.png": {
+    "sha256": "200a6bc227c4850920d95cd3948db8138dfeb3dc1c7bc81900418de5bf40eef2",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/spectrum_analysis.png.webp",
+        "width": 480,
+        "height": 268,
+        "bytes": 24424,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/spectrum_analysis.png.webp",
+        "width": 800,
+        "height": 447,
+        "bytes": 59942,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/spectrum_analysis.png.webp",
+        "width": 1200,
+        "height": 671,
+        "bytes": 98984,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/spectrum_analysis.png.webp",
+        "width": 2560,
+        "height": 1432,
+        "bytes": 319102,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/ten_skies_impatience.png": {
+    "sha256": "9db5f85290b814b29c2bdf07e68b61b08ced99d0b67987428757dac4c90f8940",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/ten_skies_impatience.png.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 4462,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/ten_skies_impatience.png.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 8492,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/ten_skies_impatience.png.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 13248,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/ten_skies_impatience.png.webp",
+        "width": 2560,
+        "height": 1600,
+        "bytes": 39784,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/the_inheritance.jpg": {
+    "sha256": "9afe0dfb06de7dad861c5d4f0cc9e3a4e2a178e721636097a953cdf76dee6d14",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/the_inheritance.jpg.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 15810,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/the_inheritance.jpg.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 36978,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/the_inheritance.jpg.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 65550,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/the_inheritance.jpg.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 281016,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/thinly_veiled_threats.png": {
+    "sha256": "256be137b971952071281a2a44465e42ad6d0f23020257559e912ab7c570a5ad",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/thinly_veiled_threats.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 6998,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/thinly_veiled_threats.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 19108,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/thinly_veiled_threats.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 40978,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/thinly_veiled_threats.png.webp",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 252348,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/wetlands.png": {
+    "sha256": "7699592091db767171bba17844ecd341d67ec854e09d226574b1578249d88625",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/wetlands.png.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 4372,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/wetlands.png.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 8054,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/wetlands.png.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 12998,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/wetlands.png.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 28590,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/film_stills/wonderland.png": {
+    "sha256": "39da4c71289f800ac670b62268f9b8c7620f2746cfd1020c48fb6f6219cfbfad",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/film_stills/wonderland.png.webp",
+        "width": 480,
+        "height": 205,
+        "bytes": 6708,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/film_stills/wonderland.png.webp",
+        "width": 800,
+        "height": 342,
+        "bytes": 17446,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/film_stills/wonderland.png.webp",
+        "width": 1200,
+        "height": 514,
+        "bytes": 30580,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/film_stills/wonderland.png.webp",
+        "width": 2551,
+        "height": 1092,
+        "bytes": 112676,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-002.jpg": {
+    "sha256": "02855d5609d8d045a01021788d17a40b491db6e75bd4d32e77edd6ba587db8ca",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-002.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 3928,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-002.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 14704,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-002.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 41246,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-002.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 673364,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-007.jpg": {
+    "sha256": "569e921f12daf05f46b412473cedbda0d4826b0e53c875cb9bdf86cf3a160857",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-007.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 2858,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-007.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 8000,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-007.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 18794,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-007.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 408102,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-010.jpg": {
+    "sha256": "0b87e99d071765fbd78c86cc4fa944dd62587d374b5ec95ba638a584db74cbfc",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-010.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 3034,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-010.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 6080,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-010.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 10470,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-010.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 148356,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-012.jpg": {
+    "sha256": "3df0d9dbb1177afe1401817d856f031a951c5b8eb9732a7cc1dcc63e327b5223",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-012.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 3000,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-012.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 8524,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-012.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 18376,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-012.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 343698,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-014.jpg": {
+    "sha256": "c42069c6f26ef69d096c4cee0225160d21c7d0042158eefbece8aa2be10228e2",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-014.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 4964,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-014.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 12500,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-014.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 24390,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-014.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 300808,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-015.jpg": {
+    "sha256": "6c1a439f3ca0dde2c7d3f165ef702db2d93d0dd8ffe326b6f080881a73ec5800",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-015.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 2834,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-015.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 5988,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-015.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 10228,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-015.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 105306,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-016.jpg": {
+    "sha256": "46d9264c9b0ef61050798eaf6b015f0e8dd7cec0dbf583cbd416430f21264a88",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-016.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 2332,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-016.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 4674,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-016.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 8940,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-016.jpg.webp",
+        "width": 3840,
+        "height": 959,
+        "bytes": 219346,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-044.jpg": {
+    "sha256": "280b23b40266f2d69dbc3809b0d6d38992f08372a00d0180616cc3b679c36d94",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-044.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 4110,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-044.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 19422,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-044.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 68232,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-044.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 843396,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-045.jpg": {
+    "sha256": "e4c53ffaebcc03c833f033d92f2cd26bacde5271cf570d8487923bc377574d63",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-045.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 4838,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-045.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 25574,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-045.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 74334,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-045.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 1490904,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/lightscapes/lightscape-047.jpg": {
+    "sha256": "99d3f6000d0fd1df3c2427803a0fcda6a9e8a1a9feeb1f9e15fcaccd70bd0441",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/lightscapes/lightscape-047.jpg.webp",
+        "width": 480,
+        "height": 120,
+        "bytes": 2960,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/lightscapes/lightscape-047.jpg.webp",
+        "width": 800,
+        "height": 200,
+        "bytes": 11002,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/lightscapes/lightscape-047.jpg.webp",
+        "width": 1200,
+        "height": 300,
+        "bytes": 37974,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/lightscapes/lightscape-047.jpg.webp",
+        "width": 3840,
+        "height": 960,
+        "bytes": 1147570,
+        "limit": 3840,
+        "quality": 92
+      }
+    }
+  },
+  "/img/manifestations/007_7.JPG": {
+    "sha256": "37d956ad8d986040c5ce72d9fc7ca5f2f1ff2b7443d5d163da3715c31f85f66b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/007_7.JPG.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 11882,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/007_7.JPG.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 50134,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/007_7.JPG.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 128794,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/007_7.JPG.webp",
+        "width": 1500,
+        "height": 1000,
+        "bytes": 324414,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/015_15.JPG": {
+    "sha256": "896235ad0d95c04bf47748b48c0fe875e23766ad8f028b2318864065a1164161",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/015_15.JPG.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13914,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/015_15.JPG.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 39336,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/015_15.JPG.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 98648,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/015_15.JPG.webp",
+        "width": 1500,
+        "height": 1000,
+        "bytes": 277666,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/036_36.JPG": {
+    "sha256": "c9973a1fb8e028761ffce54752f1b7f2dbba14d3fff62effc48fdda9f343cfc3",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/036_36.JPG.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 26896,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/036_36.JPG.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 113450,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/036_36.JPG.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 287918,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/036_36.JPG.webp",
+        "width": 1500,
+        "height": 1000,
+        "bytes": 638080,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/042_42.JPG": {
+    "sha256": "66d185d0cf6d26028ef780f5e0aa555a263187ca42065d4d166fb0364bde8663",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/042_42.JPG.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 2810,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/042_42.JPG.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 5990,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/042_42.JPG.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 11446,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/042_42.JPG.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 92844,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/41150002.jpg": {
+    "sha256": "f16efad3669b8e71f36655a5556ae7327bdcd8058365024194fe009742fd1476",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/41150002.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 37774,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/41150002.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 109248,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/41150002.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 239164,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/41150002.jpg.webp",
+        "width": 2560,
+        "height": 1698,
+        "bytes": 1648368,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/41150004.jpg": {
+    "sha256": "66acc2534d08f82bc2ed44dc847b05f5ab87c9dcfe1a3456f5b8808f588f047b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/41150004.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 6698,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/41150004.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 18040,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/41150004.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 47668,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/41150004.jpg.webp",
+        "width": 2560,
+        "height": 1698,
+        "bytes": 714064,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/41150013.jpg": {
+    "sha256": "41f74e965bfa1c0238492d03ebda8c92123ea48d0c08565f8ecddd43308ed675",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/41150013.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 8862,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/41150013.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 31546,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/41150013.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 95226,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/41150013.jpg.webp",
+        "width": 2560,
+        "height": 1698,
+        "bytes": 1271456,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/41150014.jpg": {
+    "sha256": "960949061b73f7d62344e2d3a7396fc696e7147f38aab5905ad25d4c2504a9a1",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/41150014.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 4068,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/41150014.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 21308,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/41150014.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 98712,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/41150014.jpg.webp",
+        "width": 2560,
+        "height": 1698,
+        "bytes": 1408414,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/41150025.jpg": {
+    "sha256": "86b6a90ff3dc26a6d82d1c07e54df53eb660a95c28a6a495b0394b68f12b641b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/41150025.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 13694,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/41150025.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 43186,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/41150025.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 131914,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/41150025.jpg.webp",
+        "width": 2560,
+        "height": 1698,
+        "bytes": 1410264,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/43610003.jpg": {
+    "sha256": "6ce76f0434d79cb6bed18184d47527d5d2bb89f14598516ab23f000ed77a0db6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/43610003.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 7372,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/43610003.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 19084,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/43610003.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 35340,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/43610003.jpg.webp",
+        "width": 2560,
+        "height": 1697,
+        "bytes": 435116,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/43610008.jpg": {
+    "sha256": "eb46e728d7d548d336dd49ea30f25285f03b9c4e211a247675794a731c787ba6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/43610008.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 18186,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/43610008.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 42190,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/43610008.jpg.webp",
+        "width": 1200,
+        "height": 796,
+        "bytes": 105344,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/43610008.jpg.webp",
+        "width": 2560,
+        "height": 1697,
+        "bytes": 1079032,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/manifestations/90280023.jpg": {
+    "sha256": "473efe215eb47c27c1f4f7c9d09d263b557028d9a3c1566a2f898ac1a8f8331a",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/manifestations/90280023.jpg.webp",
+        "width": 480,
+        "height": 318,
+        "bytes": 2510,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/manifestations/90280023.jpg.webp",
+        "width": 800,
+        "height": 530,
+        "bytes": 36334,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/manifestations/90280023.jpg.webp",
+        "width": 1200,
+        "height": 795,
+        "bytes": 216294,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/manifestations/90280023.jpg.webp",
+        "width": 1545,
+        "height": 1024,
+        "bytes": 618280,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/10_file_new_window.jpg": {
+    "sha256": "0ba2cc4101a9ca41f7b100fcd0e50b4ce53ba863ed17f198ab9d18c70efdde6b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/10_file_new_window.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 23462,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/10_file_new_window.jpg.webp",
+        "width": 723,
+        "height": 723,
+        "bytes": 52758,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/10_file_new_window.jpg.webp",
+        "width": 723,
+        "height": 723,
+        "bytes": 52758,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/10_file_new_window.jpg.webp",
+        "width": 723,
+        "height": 723,
+        "bytes": 75998,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/11_evil_doesn't_live_here.jpg": {
+    "sha256": "45a00d8aa796fa8880c0a5f4497994bce049ac8df6d426dc59f895b5d47f9b00",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/11_evil_doesn't_live_here.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 55994,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/11_evil_doesn't_live_here.jpg.webp",
+        "width": 680,
+        "height": 680,
+        "bytes": 103560,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/11_evil_doesn't_live_here.jpg.webp",
+        "width": 680,
+        "height": 680,
+        "bytes": 103560,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/11_evil_doesn't_live_here.jpg.webp",
+        "width": 680,
+        "height": 680,
+        "bytes": 141014,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/12_the_infrastructures_of_fear.jpg": {
+    "sha256": "e9ffe3501952c9fb09a99a0cb038a2e63bdb8d873445159b0ca91527e10b4837",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/12_the_infrastructures_of_fear.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 47500,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/12_the_infrastructures_of_fear.jpg.webp",
+        "width": 716,
+        "height": 716,
+        "bytes": 105866,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/12_the_infrastructures_of_fear.jpg.webp",
+        "width": 716,
+        "height": 716,
+        "bytes": 105866,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/12_the_infrastructures_of_fear.jpg.webp",
+        "width": 716,
+        "height": 716,
+        "bytes": 151424,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/13_the_impact.jpg": {
+    "sha256": "6a9f790c03dfdea0b916abc47cf66a6d90eb37b85ab396d502d7e57baaad5de7",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/13_the_impact.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 43344,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/13_the_impact.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 99884,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/13_the_impact.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 99884,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/13_the_impact.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 132638,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/14_cracking_the_veneer_of_the_suburban_subsurface.jpg": {
+    "sha256": "3f8ec207e7a85a4d67e0244e4aed941e1d7dbeaf16ad35c0fd7627e8ce999652",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/14_cracking_the_veneer_of_the_suburban_subsurface.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 105914,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/14_cracking_the_veneer_of_the_suburban_subsurface.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 215092,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/14_cracking_the_veneer_of_the_suburban_subsurface.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 215092,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/14_cracking_the_veneer_of_the_suburban_subsurface.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 264122,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/15_the_aftermath.jpg": {
+    "sha256": "d29448662aa244509b157f529d975475893554cbb8f5b0f1e82e8c655b267164",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/15_the_aftermath.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 32132,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/15_the_aftermath.jpg.webp",
+        "width": 715,
+        "height": 715,
+        "bytes": 88764,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/15_the_aftermath.jpg.webp",
+        "width": 715,
+        "height": 715,
+        "bytes": 88764,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/15_the_aftermath.jpg.webp",
+        "width": 715,
+        "height": 715,
+        "bytes": 125076,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/17_the_fabric_of_time_and_space.jpg": {
+    "sha256": "234dc9ee53945d9b6e42d8684e49977fa5b9ad998849f13317e66bf9ea28d115",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/17_the_fabric_of_time_and_space.jpg.webp",
+        "width": 369,
+        "height": 369,
+        "bytes": 7726,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/17_the_fabric_of_time_and_space.jpg.webp",
+        "width": 369,
+        "height": 369,
+        "bytes": 10762,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/17_the_fabric_of_time_and_space.jpg.webp",
+        "width": 369,
+        "height": 369,
+        "bytes": 10762,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/17_the_fabric_of_time_and_space.jpg.webp",
+        "width": 369,
+        "height": 369,
+        "bytes": 19312,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/18_justice_is_an_organism.jpg": {
+    "sha256": "d51a239f2712094903b39e5e1c70c7991defa0f2964eb1b3e84722d6a92d591e",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/18_justice_is_an_organism.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 24104,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/18_justice_is_an_organism.jpg.webp",
+        "width": 657,
+        "height": 657,
+        "bytes": 51526,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/18_justice_is_an_organism.jpg.webp",
+        "width": 657,
+        "height": 657,
+        "bytes": 51526,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/18_justice_is_an_organism.jpg.webp",
+        "width": 657,
+        "height": 657,
+        "bytes": 80858,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/19_institutional_resistence.jpg": {
+    "sha256": "6b7c798269395d62d5cf3c8c5f4a9659a67e4190074e6dc6f896f1ea9040ba77",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/19_institutional_resistence.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 31198,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/19_institutional_resistence.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 71284,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/19_institutional_resistence.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 71284,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/19_institutional_resistence.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 102342,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/1_in_the_line_light.jpg": {
+    "sha256": "f41cdc531ce2310791b5f0dc869b1893ac882678b593f45fd3a353628792712b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/1_in_the_line_light.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 25896,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/1_in_the_line_light.jpg.webp",
+        "width": 712,
+        "height": 712,
+        "bytes": 54868,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/1_in_the_line_light.jpg.webp",
+        "width": 712,
+        "height": 712,
+        "bytes": 54868,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/1_in_the_line_light.jpg.webp",
+        "width": 712,
+        "height": 712,
+        "bytes": 84636,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/20_mercantilism_in_the_land_of_oz.jpg": {
+    "sha256": "029614a2b6e4685c28b39d9461e0e2e46ca68aa6077762cf8c9b1f4d37f6a46b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/20_mercantilism_in_the_land_of_oz.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 45206,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/20_mercantilism_in_the_land_of_oz.jpg.webp",
+        "width": 560,
+        "height": 560,
+        "bytes": 62956,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/20_mercantilism_in_the_land_of_oz.jpg.webp",
+        "width": 560,
+        "height": 560,
+        "bytes": 62956,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/20_mercantilism_in_the_land_of_oz.jpg.webp",
+        "width": 560,
+        "height": 560,
+        "bytes": 80982,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/2_post-industrial_service_economics.jpg": {
+    "sha256": "6e5ae3883cd9373317ccf5d13d06a4acc56421454c3fbab426f245119d13b723",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/2_post-industrial_service_economics.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 51608,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/2_post-industrial_service_economics.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 122448,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/2_post-industrial_service_economics.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 122448,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/2_post-industrial_service_economics.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 166302,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/3_cybernatural_camouflage.jpg": {
+    "sha256": "af3854f2ad0eda8b4e0d34ca9906506611aa3f3a615e199ea6e5ed66333115a0",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/3_cybernatural_camouflage.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 67468,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/3_cybernatural_camouflage.jpg.webp",
+        "width": 691,
+        "height": 691,
+        "bytes": 156452,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/3_cybernatural_camouflage.jpg.webp",
+        "width": 691,
+        "height": 691,
+        "bytes": 156452,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/3_cybernatural_camouflage.jpg.webp",
+        "width": 691,
+        "height": 691,
+        "bytes": 204660,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/4_electromagnetic_emissions.jpg": {
+    "sha256": "abce932c1e4ffb1a3c89e4db83b6e35c866b6dc40bab010cf8ebd930aeab7f73",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/4_electromagnetic_emissions.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 38662,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/4_electromagnetic_emissions.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 103830,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/4_electromagnetic_emissions.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 103830,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/4_electromagnetic_emissions.jpg.webp",
+        "width": 726,
+        "height": 726,
+        "bytes": 153478,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/5_convienent_pruning.jpg": {
+    "sha256": "f0134b738313db50de10ab48faca8e270698ce5eddc2046d4db17dcf6bf090d7",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/5_convienent_pruning.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 39720,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/5_convienent_pruning.jpg.webp",
+        "width": 732,
+        "height": 732,
+        "bytes": 92264,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/5_convienent_pruning.jpg.webp",
+        "width": 732,
+        "height": 732,
+        "bytes": 92264,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/5_convienent_pruning.jpg.webp",
+        "width": 732,
+        "height": 732,
+        "bytes": 127226,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/6_split_screen.jpg": {
+    "sha256": "c291b12bb9b9b8bca0a7d040177285e1d3e4cbe04b33a99b1256d5f3529372e3",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/6_split_screen.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 40936,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/6_split_screen.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 114960,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/6_split_screen.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 114960,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/6_split_screen.jpg.webp",
+        "width": 724,
+        "height": 724,
+        "bytes": 164410,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/8_up_against_the_wall.jpg": {
+    "sha256": "fe7327d667a12720c3491a5b423e2d96c2d5451d0abcf3ce7e5dfed9f1f78d39",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/8_up_against_the_wall.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 53952,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/8_up_against_the_wall.jpg.webp",
+        "width": 778,
+        "height": 778,
+        "bytes": 150462,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/8_up_against_the_wall.jpg.webp",
+        "width": 778,
+        "height": 778,
+        "bytes": 150462,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/8_up_against_the_wall.jpg.webp",
+        "width": 778,
+        "height": 778,
+        "bytes": 209942,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/ntsa/9_liberal_social_warfare_state.jpg": {
+    "sha256": "a3ad5c4bc581baf7641b9d670ee5eb32057a92bbfe7200d04381f0da28b25910",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/ntsa/9_liberal_social_warfare_state.jpg.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 52442,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/ntsa/9_liberal_social_warfare_state.jpg.webp",
+        "width": 689,
+        "height": 689,
+        "bytes": 92838,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/ntsa/9_liberal_social_warfare_state.jpg.webp",
+        "width": 689,
+        "height": 689,
+        "bytes": 92838,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/ntsa/9_liberal_social_warfare_state.jpg.webp",
+        "width": 689,
+        "height": 689,
+        "bytes": 118038,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/plovers.jpg": {
+    "sha256": "bb8f38cde32e79557cdecfdbf3e9fdc0351d184514e7bc199520173f7ac76f23",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/plovers.jpg.webp",
+        "width": 480,
+        "height": 333,
+        "bytes": 33932,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/plovers.jpg.webp",
+        "width": 800,
+        "height": 556,
+        "bytes": 120636,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/plovers.jpg.webp",
+        "width": 1200,
+        "height": 833,
+        "bytes": 310846,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/plovers.jpg.webp",
+        "width": 2468,
+        "height": 1714,
+        "bytes": 1639256,
+        "limit": 2560,
+        "quality": 88
+      }
+    }
+  },
+  "/img/volumes/thesis-1.jpg": {
+    "sha256": "e626b3adec13ba830120e30840305647646415a6ebd8f1db27ad3a17628827b6",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-1.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 23934,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-1.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 52876,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-1.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 89552,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-1.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 602948,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-10.jpg": {
+    "sha256": "a143c0ab2011bedb742b102ae5e1b25b0d765491ab8f232665464eeee459225a",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-10.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13804,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-10.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 32878,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-10.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 56486,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-10.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 409488,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-11.jpg": {
+    "sha256": "4c01bf9b4b6cd03451becc5d4904b52193e79eeaaa53f376c46c75663b1f0930",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-11.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 10138,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-11.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 22260,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-11.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 36600,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-11.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 311712,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-12.jpg": {
+    "sha256": "7a6769c506f59bcf423148940c4401a4dd917ae41424ec36898227b3c308d115",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-12.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 16638,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-12.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 40954,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-12.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 73942,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-12.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 622760,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-3.jpg": {
+    "sha256": "f154618e07990ad50f5b5da7a65b8e64a4b4980d587902b0b9c62cd4a3707c1a",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-3.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 21374,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-3.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 50726,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-3.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 88604,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-3.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 710996,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-4.jpg": {
+    "sha256": "b82b8308efd6311f320f323d17d3f7412f675a52047b5b33ed0363dd74727381",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-4.jpg.webp",
+        "width": 480,
+        "height": 342,
+        "bytes": 28446,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-4.jpg.webp",
+        "width": 800,
+        "height": 569,
+        "bytes": 66338,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-4.jpg.webp",
+        "width": 1200,
+        "height": 854,
+        "bytes": 114496,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-4.jpg.webp",
+        "width": 2560,
+        "height": 1822,
+        "bytes": 609300,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-5.jpg": {
+    "sha256": "f2823ff51aec2d8cc2970ccb57d17a770c39769c2720842ba6e4512ad856a962",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-5.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 22440,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-5.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 49972,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-5.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 83366,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-5.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 530520,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-6.jpg": {
+    "sha256": "eea4ab09ae8e181ff4d6e50bdafbc479d09c484a84f757cb9717e2d1518bc71b",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-6.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 10606,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-6.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 25854,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-6.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 45340,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-6.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 485588,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-7.jpg": {
+    "sha256": "8985ba5065b3c658c661561d8056131e5334b6f44c216cb4ed6f40dabf5c1173",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-7.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 15726,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-7.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 33662,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-7.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 56166,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-7.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 431334,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  },
+  "/img/volumes/thesis-8.jpg": {
+    "sha256": "89c1ce624f496659cd85de9dd1c61f5ddc7dbb97f0a065ffafd35429beac06af",
+    "version": 1,
+    "variants": {
+      "small": {
+        "url": "/assets/images/small/volumes/thesis-8.jpg.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 10464,
+        "limit": 480,
+        "quality": 82
+      },
+      "thumbnail": {
+        "url": "/assets/images/thumbnail/volumes/thesis-8.jpg.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 25560,
+        "limit": 800,
+        "quality": 85
+      },
+      "cover": {
+        "url": "/assets/images/cover/volumes/thesis-8.jpg.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 48742,
+        "limit": 1200,
+        "quality": 85
+      },
+      "display": {
+        "url": "/assets/images/display/volumes/thesis-8.jpg.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 486704,
+        "limit": 2560,
+        "quality": 90
+      }
+    }
+  }
+}

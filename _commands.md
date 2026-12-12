@@ -25,3 +25,20 @@ git commit -m "Update portfolio"
 ## Push changes to GitHub
 
 git push origin main
+
+
+
+# Activate image processing environment
+source .venv/bin/activate
+
+# Audit original images
+python _scripts/optimize-images.py --audit
+
+# Process new or modified images
+python _scripts/optimize-images.py
+
+# Force regeneration of all optimized images
+python _scripts/optimize-images.py --force
+
+# Check optimized image storage
+du -h --max-depth=1 assets/images/

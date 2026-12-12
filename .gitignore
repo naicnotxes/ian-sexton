@@ -5,3 +5,8 @@ _site/
 .bundle/
 vendor/
 .DS_Store
+
+# Python development environment
+.venv/
+__pycache__/
+*.pyc
