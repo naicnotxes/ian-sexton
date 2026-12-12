@@ -7,7 +7,7 @@ year: 2015
 status:
 medium: Moving Image
 format: Digital Video
-duration: 
+duration: "Excerpt"
 dimensions:
 edition:
 role: 1st Assistant Camera

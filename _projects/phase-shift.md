@@ -14,7 +14,7 @@ subtitle:
 year:
 status:
 format: Animation
-duration: 2:22
+duration: "2:22"
 dimensions:
 edition:
 role: Director

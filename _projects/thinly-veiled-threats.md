@@ -14,7 +14,7 @@ subtitle:
 year: 2022
 status:
 format: 16mm color
-duration: 0:11
+duration: "0:11"
 dimensions:
 edition:
 role: Director

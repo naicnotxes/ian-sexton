@@ -14,7 +14,7 @@ subtitle:
 year:
 status:
 format:
-duration: 1:00
+duration: "1:00"
 dimensions:
 edition:
 role: Director

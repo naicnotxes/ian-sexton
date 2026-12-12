@@ -14,7 +14,7 @@ subtitle:
 year: 2022
 status:
 format: Found Footage
-duration: 0:50
+duration: "0:50"
 dimensions:
 edition:
 role: Director

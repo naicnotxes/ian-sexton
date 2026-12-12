@@ -6,7 +6,7 @@ year: 2026
 status: Completed
 medium: Digital Video
 format:
-duration: 11:53
+duration: "11:53"
 categories:
 - experimental
 - documentary

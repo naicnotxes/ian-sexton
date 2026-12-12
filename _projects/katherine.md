@@ -1,5 +1,5 @@
 ---
-title: Katherine - excerpt
+title: Katherine
 layout: project
 categories:
 - narrative
@@ -13,8 +13,8 @@ current: false
 subtitle:
 year: 2017
 status:
-format: excerpt
-duration: 5:54
+format: Digital Video
+duration: "Excerpt - 5:54" 
 dimensions:
 edition:
 role: Cinematographer

@@ -14,7 +14,7 @@ subtitle:
 year: 2022
 status:
 format: Digital Screen Capture
-duration: 0:06
+duration: "0:06"
 dimensions:
 edition:
 role: Director

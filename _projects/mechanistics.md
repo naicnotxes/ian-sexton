@@ -14,7 +14,7 @@ subtitle:
 year:
 status:
 format: 16mm color
-duration: 2:02
+duration: "2:02"
 dimensions:
 edition:
 role: Director
