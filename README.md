@@ -334,3 +334,36 @@ This manual reflects the supplied source snippets and reported successful tests,
 ## Practice and classification navigation
 
 The Work page uses `_data/practices.yml` for Moving, Still and Spatial covers and `_data/selected-work.yml` for ordered project slugs. Projects use `practice: [moving]` (multiple values allowed) and `categories: [experimental]` for classifications. `_data/categories.yml` defines the practice associated with each classification. Add a collection page with matching `practice` and `category` front matter for new classifications. Older category documentation above is superseded by this section. Project URLs remain unchanged.
+
+## Image optimization
+
+Original images are maintained in `img/`.
+
+Web-optimized WebP derivatives are generated in
+`assets/images/` using `_scripts/optimize-images.py`.
+
+The generated `_data/image-manifest.json` maps original
+image paths to their optimized derivatives.
+
+### Adding or replacing images
+
+1. Place the original image in the appropriate img directory.
+2. Reference the original path in project metadata.
+3. Activate the Python virtual environment.
+4. Run the image optimization utility.
+5. Test the website locally.
+6. Commit the original, derivatives and updated manifest.
+
+Commands:
+
+    source .venv/bin/activate
+    python _scripts/optimize-images.py
+
+The responsive-image include automatically selects
+appropriate image resolutions.
+
+Original images are excluded from the Jekyll build.
+Do not reference original images directly in HTML.
+
+The initial optimized production build occupied 43 MB,
+including 42 MB of optimized image derivatives.

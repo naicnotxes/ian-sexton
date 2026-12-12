@@ -13,6 +13,7 @@ exclude:
   - _scripts/
   - _templates/
   - .venv/
+  - img/
 collections:
   projects:
     output: true

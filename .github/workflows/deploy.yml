@@ -41,6 +41,11 @@ jobs:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
+            - name: Validate image references
+        run: python3 _scripts/validate-images.py --baseurl "$PAGES_BASE_PATH"
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
