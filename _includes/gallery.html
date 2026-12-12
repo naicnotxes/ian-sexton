@@ -11,11 +11,7 @@
 
                     {% if project.thumbnail and project.thumbnail != empty %}
 
-                        <img
-                            class="project-thumb"
-                            src="{{ project.thumbnail | relative_url }}"
-                            alt=""
-                            loading="lazy">
+                        {% include responsive-image.html src=project.thumbnail preset='thumbnail' class='project-thumb' alt='' sizes='(min-width: 1400px) 440px, (min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw' %}
 
                     {% endif %}
 

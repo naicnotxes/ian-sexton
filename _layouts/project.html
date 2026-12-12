@@ -29,9 +29,7 @@ layout: default
 
         {% if page.thumbnail and page.thumbnail != empty %}
 
-            <img class="project-image"
-                 src="{{ page.thumbnail | relative_url }}"
-                 alt="{{ page.title | escape }}">
+            {% include responsive-image.html src=page.thumbnail preset='display' class='project-image' alt=page.title sizes='(min-width: 1400px) 1320px, 100vw' priority=true %}
 
         {% endif %}
 

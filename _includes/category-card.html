@@ -14,10 +14,7 @@
 
         {% if category.cover and category.cover != empty %}
 
-            <img
-                src="{{ category.cover | relative_url }}"
-                alt=""
-                loading="lazy">
+            {% include responsive-image.html src=category.cover preset='cover' alt='' sizes='(min-width: 1400px) 440px, (min-width: 768px) 33vw, 100vw' %}
 
         {% else %}
 

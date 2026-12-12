@@ -3,8 +3,20 @@
 {% for image in include.images %}
 {% assign src = image.src | default: image %}
 <figure class="art-item">
-<a href="{{ src | relative_url }}" class="art-open" target="_blank" rel="noopener" aria-label="View full image {{ forloop.index }}">
-<img src="{{ src | relative_url }}" alt="{{ image.alt | default: image.title | default: page.title | escape }}" loading="lazy">
+{% assign art_entry = site.data['image-manifest'][src] %}
+{% assign art_full = art_entry.variants.display.url | default: src %}
+<a href="{{ art_full | relative_url | escape }}" class="art-open" target="_blank" rel="noopener" aria-label="View full image {{ forloop.index }}">
+{% assign art_alt = image.alt | default: image.title | default: page.title %}
+{% assign art_preset = 'display' %}
+{% assign art_sizes = '(min-width: 1400px) 1320px, 100vw' %}
+{% if mode == 'grid' %}
+  {% assign art_preset = 'thumbnail' %}
+  {% assign art_sizes = '(min-width: 768px) 33vw, 100vw' %}
+{% elsif mode == 'masonry' %}
+  {% assign art_preset = 'cover' %}
+  {% assign art_sizes = '(min-width: 768px) 33vw, 100vw' %}
+{% endif %}
+{% include responsive-image.html src=src preset=art_preset alt=art_alt sizes=art_sizes %}
 </a>
 {% include image-caption.html image=image %}
 </figure>

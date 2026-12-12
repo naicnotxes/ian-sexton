@@ -35,10 +35,8 @@
                        aria-label="{{ project.title | escape }}">
                 {% endif %}
 
-                <img
-                    src="{{ image_path | relative_url }}"
-                    alt="{{ item.alt | default: project.title | default: image_alt | escape }}"
-                    loading="lazy">
+                {% assign mosaic_alt = item.alt | default: project.title | default: image_alt %}
+                {% include responsive-image.html src=image_path preset='thumbnail' alt=mosaic_alt sizes='(min-width: 1200px) 330px, (min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw' %}
 
                 {% if project %}
                     </a>

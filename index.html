@@ -2,10 +2,7 @@
 title: Home
 ---
 <h1 class="visually-hidden">{{ page.title | escape }}</h1>
-<img
-    class="hero-image"
-    src="{{ '/img/plovers.jpg' | relative_url }}"
-    alt="Plovers">
+{% include responsive-image.html src='/img/plovers.jpg' preset='display' class='hero-image' alt='Plovers' sizes='100vw' priority=true %}
 
 <section class="container py-5">
     <div class="prose">

@@ -1,0 +1,30 @@
+{%- assign ri_entry = site.data['image-manifest'][include.src] -%}
+{%- assign ri_variants = ri_entry.variants -%}
+{%- assign ri_preset = include.preset | default: 'thumbnail' -%}
+{%- assign ri_image = ri_variants[ri_preset] -%}
+{%- assign ri_keys = 'small,thumbnail' | split: ',' -%}
+{%- if ri_preset == 'cover' -%}
+  {%- assign ri_keys = 'small,thumbnail,cover' | split: ',' -%}
+{%- elsif ri_preset == 'display' -%}
+  {%- assign ri_keys = 'small,thumbnail,cover,display' | split: ',' -%}
+{%- endif -%}
+{%- assign ri_seen = '|' -%}
+{%- capture ri_srcset -%}
+  {%- for ri_key in ri_keys reversed -%}
+    {%- assign ri_variant = ri_variants[ri_key] -%}
+    {%- if ri_variant.url -%}
+      {%- assign ri_token = ri_variant.width | prepend: '|' | append: '|' -%}
+      {%- unless ri_seen contains ri_token -%}
+        {%- unless ri_seen == '|' -%}, {% endunless -%}
+        {{ ri_variant.url | relative_url }} {{ ri_variant.width }}w
+        {%- assign ri_seen = ri_seen | append: ri_variant.width | append: '|' -%}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+<img{% if include.class %} class="{{ include.class | escape }}"{% endif %}
+ src="{{ ri_image.url | default: include.src | relative_url | escape }}"
+ alt="{{ include.alt | escape }}"
+ {% if ri_image.url %}width="{{ ri_image.width }}" height="{{ ri_image.height }}"
+ {% if ri_srcset != empty %}srcset="{{ ri_srcset | strip | escape }}" sizes="{{ include.sizes | default: '100vw' | escape }}"{% endif %}{% endif %}
+ {% if include.priority %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
