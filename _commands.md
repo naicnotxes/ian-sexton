@@ -27,7 +27,6 @@ git commit -m "Update portfolio"
 git push origin main
 
 
-
 # Activate image processing environment
 source .venv/bin/activate
 
