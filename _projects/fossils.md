@@ -28,8 +28,8 @@ images:
   caption: Paper on glass with mirrored spray. 
   alt:
 subtitle: It's an older code, sir, but it checks out.
-status:
-format:
+status: 
+format: Works on Paper
 duration: 
 dimensions: Variable
 edition: Unique

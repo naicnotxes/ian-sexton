@@ -24,7 +24,7 @@ technical: {}
 exhibitions: []
 awards: []
 publications: []
-links: []
+links: [https://filmmakerscollab.org/films/the-inheritance/, https://www.theinheritancemovie.com/]
 images: []
 gallery_mode: sequential
 practice:

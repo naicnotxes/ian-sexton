@@ -5,7 +5,7 @@ layout: project
 subtitle:
 year: 2015
 status:
-medium: Moving Image
+medium: Narrative Short
 format: Digital Video
 duration: "Excerpt"
 dimensions:
@@ -18,7 +18,7 @@ order: 140
 thumbnail:
 vimeo_embed: src="https://player.vimeo.com/video/1041761873?h=f4c3548a59"
 aspect_ratio: "16/9"
-credits: []
+credits: [Directed by Padrick Ritch]
 technical:
   acquisition:
   resolution:

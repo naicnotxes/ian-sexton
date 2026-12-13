@@ -3,7 +3,7 @@ title: Wonderland
 layout: project
 categories:
 - narrative
-medium: Moving Image
+medium: Narrative Short
 order: 120
 thumbnail: "/img/film_stills/wonderland.png"
 vimeo_embed: https://youtu.be/vlyP-O4xg94?si=FGmmIhZLPpFd7fcp
@@ -24,9 +24,15 @@ technical: {}
 exhibitions: []
 awards: []
 publications: []
-links: [https://player.vimeo.com/video/769116809?autopause=0&player_id=0&app_id=58479]
+links: []
 images: []
 gallery_mode: sequential
 practice:
 - moving
 ---
+
+## Youtube: [wonderland](https://youtu.be/vlyP-O4xg94?si=FGmmIhZLPpFd7fcp)
+
+### Directed by Padrick Ritch
+
+[Padrick Ritch Films](https://www.ritch-films.com/)

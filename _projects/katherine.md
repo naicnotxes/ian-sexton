@@ -3,7 +3,7 @@ title: Katherine
 layout: project
 categories:
 - narrative
-medium: Moving Image
+medium: Narrative Short
 order: 110
 thumbnail: "/img/film_stills/katherine.jpg"
 vimeo_embed: https://player.vimeo.com/video/307621730?h=45f7ccbd0e&autopause=0&player_id=0&app_id=58479
@@ -30,3 +30,7 @@ gallery_mode: sequential
 practice:
 - moving
 ---
+
+### Directed by Padrick Ritch
+
+[Padrick Ritch Films](https://www.ritch-films.com/)

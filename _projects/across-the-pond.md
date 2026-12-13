@@ -3,7 +3,7 @@ title: Across the Pond
 layout: project
 categories:
 - experimental
-medium: Moving Image
+medium: Experimental Document
 year: 2022
 duration: "2:18"
 thumbnail: "/img/film_stills/across_the_pond.jpg"
